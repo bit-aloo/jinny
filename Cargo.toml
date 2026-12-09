@@ -1,0 +1,9 @@
+[package]
+name = "llm-lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[dependencies]
+mlx-rs = { git = "https://github.com/oxiglade/mlx-rs", rev = "f64029a0cfb778fd9fba5309e31b08c7450ddde7" }
