@@ -1,0 +1,3 @@
+[env]
+MLX_ENABLE_TF32 = "0"
+RUST_TEST_THREADS = "1"
