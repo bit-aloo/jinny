@@ -72,3 +72,19 @@ pub fn scaled_dot_product_attention_simple(
 The scale is converted to the input's dtype on purpose. A 16-bit array times a
 32-bit scalar comes out 32-bit, so without that line a 16-bit input would
 silently produce a 32-bit output.
+
+## Reading
+
+- [Attention in transformers](https://www.3blue1brown.com/lessons/attention) by
+  3Blue1Brown: the best picture of what queries, keys and values are doing.
+- [Stanford CME295, lecture 1](https://www.youtube.com/watch?v=114i2Kz-LZA&t=3318s),
+  from 55:18 to 1:09:35: attention and query, key, value in a more formal
+  framing.
+- [Notes on implementing attention](https://eli.thegreenplace.net/2025/notes-on-implementing-attention/)
+  by Eli Bendersky: the same shapes worked through in NumPy.
+- [GPT in 60 lines of NumPy](https://jaykmody.com/blog/gpt-from-scratch/) by Jay
+  Mody: a whole forward pass in plain array operations, useful all through
+  this stage.
+- Classics, if you want more:
+  [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
+  and [Attention? Attention!](https://lilianweng.github.io/posts/2018-06-24-attention/).

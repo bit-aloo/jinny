@@ -49,3 +49,13 @@ pub fn linear(x: &Array, w: &Array, bias: Option<&Array>) -> Result<Array> {
 The weight is transposed because `x` is `N.. x I` and the weight is `O x I`.
 Swapping its axes to `I x O` makes the product `N.. x O`. Leading dimensions of
 `x` pass straight through.
+
+## Reading
+
+- [The softmax function](https://eli.thegreenplace.net/2016/the-softmax-function-and-its-derivative/)
+  by Eli Bendersky: read up to the section on numerical stability. The
+  derivative half is for training, which we do not do.
+- [PyTorch's `nn.Linear`](https://docs.pytorch.org/docs/stable/generated/torch.nn.Linear.html):
+  the `O x I` weight layout and the formula in one place.
+- [But what is a neural network?](https://www.3blue1brown.com/lessons/neural-networks)
+  by 3Blue1Brown: a layer shown as a matrix times a vector.

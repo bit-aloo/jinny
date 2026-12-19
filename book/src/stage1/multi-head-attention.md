@@ -75,3 +75,12 @@ nothing errors: the numbers are just wrong, because attention is mixing heads
 instead of positions. In the larger test the `L x L` mask no longer fits the
 scores, and MLX reports a shape error. Only a comparison against a known answer
 catches the first case.
+
+## Reading
+
+- [Notes on implementing attention](https://eli.thegreenplace.net/2025/notes-on-implementing-attention/)
+  by Eli Bendersky: the multi-head section covers the same reshape and
+  transpose.
+- [Transformers from scratch](https://peterbloem.nl/blog/transformers) by Peter
+  Bloem: why there are several heads, and why several narrow heads cost the
+  same as one wide one.

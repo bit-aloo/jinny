@@ -48,3 +48,16 @@ RUST_TEST_THREADS = "1"
 One test multiplies the same matrices on both devices and fails if this setting
 is ever lost. The second line runs the tests one at a time. That is a
 precaution: MLX's GPU backend has reported problems under concurrent use.
+
+## Reading
+
+- [numpy.isclose](https://numpy.org/doc/stable/reference/generated/numpy.isclose.html):
+  the comparison rule our helper uses.
+- [Comparing floating point numbers](https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/)
+  by Bruce Dawson: why a comparison needs both an absolute and a relative term.
+- [Half-precision](https://en.wikipedia.org/wiki/Half-precision_floating-point_format)
+  and [bfloat16](https://en.wikipedia.org/wiki/Bfloat16_floating-point_format):
+  the two 16-bit formats and how few digits they hold.
+- MLX on [lazy evaluation](https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html)
+  and [streams](https://ml-explore.github.io/mlx/build/html/usage/using_streams.html):
+  short pages, written for Python, but the model is the same in Rust.
